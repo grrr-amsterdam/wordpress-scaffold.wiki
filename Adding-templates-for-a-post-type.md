@@ -7,6 +7,8 @@ templates/singles/example-single.twig
 
 These templates will be [automatically rendered](Rendering-the-right-Twig-template) for that specific post type.
 
+---
+
 See also:
 
 - [WordPress template hierarchy](WordPress-template-hierarchy)

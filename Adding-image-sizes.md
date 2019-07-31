@@ -25,13 +25,17 @@ add_image_size('image-cropped--huge', 2560, 1440, true);
 
 ### Usage in templates
 
+In templates you can define the default fallback size for the `src` and `srcset` attributes. The latter will be filled with a automatically generated srcset.
+
 ```twig
 <img
     src="{{ image.src('image--tiny') }}"
     srcset="{{ image.srcset('image--tiny') }}"
-    sizes="440px"
+    sizes="(min-width: 530px) 530px, 100vw"
     alt="{{ image.alt }}"/>
 ```
+
+Note: don't forget to specify the `sizes` attribute. Forgetting this might render the `srcset` attribute useless, resulting in larger images than needed being downloaded!
 
 ### Scaling/cropping on the fly
 

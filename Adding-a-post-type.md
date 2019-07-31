@@ -29,17 +29,16 @@ class Example extends PostTypeAbstract {
 }
 ```
 
+For all available arguments of the underlying `register_post_type ` used, view the WordPress [codex](https://codex.wordpress.org/Function_Reference/register_post_type) or [code reference](https://developer.wordpress.org/reference/functions/register_post_type/).
 
-
-### Options
+### Common options
 
 A few common configuration options for post types are:
 
-- No featured image. Remove the `thumbnail` from the `supports` array and add it to you class.
-- No single/detail page: set `public` to `false`.
-- No archive/index page: set `has_archive` to `false`.
-
-For all available arguments of the underlying `register_post_type ` used, view the WordPress [codex](https://codex.wordpress.org/Function_Reference/register_post_type) or [code reference](https://developer.wordpress.org/reference/functions/register_post_type/).
+- **No featured image**. Remove the `thumbnail` from the `supports` array and add it to your class.
+- **Adding a taxonomy**. Add the taxonomy slug to the `taxonomies` array and add it to your class.
+- **No single/detail page**. Set `public` to `false`. It will not have an archive page, but is queryable.
+- **No archive/index page**. Set `has_archive` to `false`. It will still have a single/detail page, and is queryable.
 
 ### Choosing an icon
 

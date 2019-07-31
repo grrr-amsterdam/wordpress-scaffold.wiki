@@ -1,9 +1,14 @@
-Welcome to the Wordpress scaffold wiki!
+# Wordpress scaffold wiki
+
+This wiki describes the some common actions and changes needed to set up and customize a WordPress project based on this scaffold.
+
+**Note**: this wiki is work in progress.
 
 ## Getting started
 
 - Prerequisites
 - Setting up a project
+- Available CLI commands
 
 ## Theme setup
 
@@ -12,12 +17,37 @@ Welcome to the Wordpress scaffold wiki!
 
 ## Post types & taxonomies
 
+- Adding a post type
+- Adding a taxonomy
+
 ## Shortcodes & metaboxes
 
-## Advanced Custom Fields (ACF)
+- Adding a shortcode
+- ...
 
 ## Templates
 
-- WordPress template lookup & naming conventions
+- Template lookup & naming conventions
 - Adding data/context to a template
 - Twig functions & filters
+
+## Advanced Custom Fields (ACF)
+
+- Structure & naming convention (blocks, partials, clones)
+- Flexible content
+  - CMS
+  - Blocks
+  - Rendering
+- Options & snippets
+
+## Admin/CMS
+
+- Customizing the login screen
+- Adjusting the TinyMCE editor options
+- Adjusting the TinyMCE editor styling
+- Sorting menu items
+- Creating an admin view
+
+## REST API
+
+- Creating a REST API route

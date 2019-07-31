@@ -18,7 +18,7 @@ This wiki describes the most common actions and changes needed to set up and cus
 ## Theme setup
 
 - [Adding navigation menus](Adding-navigation-menus)
-- Adding image sizes
+- [Adding image sizes](Adding-image-sizes)
 
 ## Post types & taxonomies
 
@@ -35,6 +35,7 @@ This wiki describes the most common actions and changes needed to set up and cus
 - Template lookup & naming conventions
 - Adding data/context to a template
 - Twig functions & filters
+- [Using responsive images](https://github.com/grrr-amsterdam/wordpress-scaffold/wiki/Adding-image-sizes#usage-in-templates)
 
 ## Advanced Custom Fields (ACF)
 

@@ -57,11 +57,12 @@ This wiki describes the most common actions and changes needed to set up and cus
 - Adjusting the TinyMCE editor options
 - Adjusting the TinyMCE editor styling
 - Sorting menu items
-- Creating an admin view
 
-## REST API
+## Advanced
 
 - Creating a REST API route
+- Creating an admin view
+- Adding a scheduled event
 
 ## Server & deployments
 

@@ -21,7 +21,9 @@ templates/previews/<name>-preview.twig
 templates/templates/<name>-template.twig
 ```
 
-Also see:
+---
+
+See also:
 
 - [WordPress template hierarchy](WordPress-template-hierarchy)
 - [Rendering the right Twig template](Rendering-the-right-Twig-template)

@@ -10,3 +10,8 @@ $context['templates'] = [
 ];;
 Timber::render('base.twig', $context);
 ```
+
+Also see
+
+- [WordPress template hierarchy](WordPress-template-hierarchy)
+- [File & folder structure](File-&-folder-structure)

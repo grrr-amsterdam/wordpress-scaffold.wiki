@@ -18,14 +18,6 @@ $ yarn watch
 
 The latter will watch for changes in assets, and launch a proxy server on port `3000` (eg. `http://localhost.example.com:3000`)
 
-### Build minified/revisioned assets
-
-```sh
-$ yarn build:production
-```
-
-Note that this is done automatically when using the included deployment strategy.
-
 ### Folders
 
 By default, the front-end assets are located in the following folders:

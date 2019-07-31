@@ -34,10 +34,14 @@ This wiki describes the most common actions and changes needed to set up and cus
 ## Advanced Custom Fields (ACF)
 
 - Structure & naming conventions
+- Common patterns
+  - Page titles
+  - Conditional fields
 - Flexible content
   - Adding a block
   - Adding it to a template
   - Adjusting the CMS preview
+- Pre-filling select options
 - Theme options & snippets
 - Storing groups and fields & syncing 
 

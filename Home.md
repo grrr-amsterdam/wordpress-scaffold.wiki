@@ -17,7 +17,7 @@ This wiki describes the most common actions and changes needed to set up and cus
 
 ## Theme setup
 
-- Adding navigation
+- [Adding navigation menus](Adding-navigation-menus)
 - Adding image sizes
 
 ## Post types & taxonomies

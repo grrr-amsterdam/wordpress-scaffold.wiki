@@ -1,4 +1,4 @@
-Public plugins found on WordPress.org are required by [Composer](https://getcomposer.org/). These are fetched from [WordPress Packagist](https://wpackagist.org/), and will be installed in the `web/app/plugins/` directory.
+Public plugins found on WordPress.org are required by Composer. These are fetched from [WordPress Packagist](https://wpackagist.org/), and will be installed in the `web/app/plugins/` directory.
 
 ### Adding a plugin
 

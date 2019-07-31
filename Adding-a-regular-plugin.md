@@ -12,5 +12,5 @@ $ composer require wpackagist-plugin/<plugin-slug>
 
 There are two methods to find plugins: 
 
-- You can search for the plugin on WordPress Packagist
-- You can extract the slug from the plugin site on WordPress.org: `https://wordpress.org/plugins/<plugin-slug>/`
+- You can [search](https://wpackagist.org/) for the plugin on WordPress Packagist
+- You can extract the slug from the plugin site on [wordpress.org](https://wordpress.org/plugins/): `https://wordpress.org/plugins/<plugin-slug>/`

@@ -20,6 +20,13 @@ This wiki describes the most common actions and changes needed to set up and cus
 - [Adding navigation menus](Adding-navigation-menus)
 - [Adding image sizes](Adding-image-sizes)
 
+## Admin & Editor
+
+- Customizing the login screen
+- Sorting menu items
+- Adjusting the TinyMCE editor options
+- Adjusting the TinyMCE editor styling
+
 ## Post types, taxonomies & shortcodes
 
 - [Adding a post type](Adding-a-post-type)
@@ -52,13 +59,6 @@ This wiki describes the most common actions and changes needed to set up and cus
 - Pre-filling select options
 - Theme options & snippets
 - Storing groups and fields & syncing 
-
-## Admin/CMS
-
-- Customizing the login screen
-- Adjusting the TinyMCE editor options
-- Adjusting the TinyMCE editor styling
-- Sorting menu items
 
 ## Advanced
 

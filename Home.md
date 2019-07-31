@@ -20,15 +20,11 @@ This wiki describes the most common actions and changes needed to set up and cus
 - [Adding navigation menus](Adding-navigation-menus)
 - [Adding image sizes](Adding-image-sizes)
 
-## Post types & taxonomies
+## Post types, taxonomies & shortcodes
 
 - [Adding a post type](Adding-a-post-type)
 - [Adding a taxonomy](Adding-a-taxonomy)
-
-## Shortcodes & metaboxes
-
 - [Adding a shortcode](Adding-a-shortcode)
-- ...
 
 ## Templates
 

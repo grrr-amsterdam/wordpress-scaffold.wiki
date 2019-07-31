@@ -32,7 +32,11 @@ This wiki describes the most common actions and changes needed to set up and cus
 
 ## Templates
 
-- [Template lookup & naming conventions](Template-lookup-&-naming-conventions)
+- [WordPress template hierarchy](WordPress-template-hierarchy)
+- [Rendering the right Twig template](Rendering-the-right-Twig-template)
+- [Twig file & folder structure](Twig-file-&-folder-structure)
+- Adding a post type template
+- Adding a page template
 - [Adding data/context to a template](https://github.com/grrr-amsterdam/wordpress-scaffold/wiki/Adding-data-context-to-a-template)
 - [Twig functions & filters](Twig-functions-&-filters)
 - [Using responsive images](https://github.com/grrr-amsterdam/wordpress-scaffold/wiki/Adding-image-sizes#usage-in-templates)

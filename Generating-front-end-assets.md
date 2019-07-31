@@ -30,3 +30,22 @@ $ yarn build:production
 
 Note that this is done automatically when using the included deployment strategy.
 
+---
+
+```sh
+# Build assets.
+
+$ yarn build
+
+# Build assets & watch for changes.
+# This will watch for changes in assets, and launch a proxy server on 
+# port `3000` (eg. `http://localhost.example.com:3000`).
+
+$ yarn watch
+
+# Build minified/revisioned assets.
+# Note that this is done automatically when using the included deployment strategy.
+
+$ yarn build:production
+
+```

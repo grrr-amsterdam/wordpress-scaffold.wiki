@@ -7,7 +7,7 @@ This wiki describes the most common actions and changes needed to set up and cus
 ## Getting started
 
 - [Prerequisites](Prerequisites)
-- Setting up a project
+- [Setting up a project](Setting-up-a-project)
 - Generating front-end assets
 - Available CLI commands
 

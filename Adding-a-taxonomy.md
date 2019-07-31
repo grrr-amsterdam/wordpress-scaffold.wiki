@@ -36,3 +36,8 @@ There are two ways to _bind_ a taxonomy to a post type:
 - Add it to the `taxonomies` array while registering the post type.
 
 We're using the second method, since that show in the post type itself which taxonomies it's using.
+
+### Caveats
+
+- The registered name cannot be longer than 32 characters
+- It cannot contain hyphens like in post types, so we'll use underscores `example_type`

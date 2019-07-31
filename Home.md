@@ -1,6 +1,6 @@
 # Wordpress scaffold wiki
 
-This wiki describes the some common actions and changes needed to set up and customize a WordPress project based on this scaffold.
+This wiki describes the most common actions and changes needed to set up and customize a WordPress project based on this scaffold.
 
 **Note**: this wiki is work in progress.
 

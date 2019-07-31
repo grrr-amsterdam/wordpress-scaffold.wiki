@@ -13,7 +13,7 @@ This wiki describes the some common actions and changes needed to set up and cus
 ## Theme setup
 
 - Adding navigation
-- Adding image scaling templates
+- Adding image sizes
 
 ## Post types & taxonomies
 
@@ -39,6 +39,7 @@ This wiki describes the some common actions and changes needed to set up and cus
   - Blocks
   - Rendering
 - Options & snippets
+- Storing groups and fields & syncing 
 
 ## Admin/CMS
 

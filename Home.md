@@ -22,7 +22,7 @@ This wiki describes the most common actions and changes needed to set up and cus
 
 ## Post types & taxonomies
 
-- Adding a post type
+- [Adding a post type](Adding-a-post-type)
 - Adding a taxonomy
 
 ## Shortcodes & metaboxes

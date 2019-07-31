@@ -53,6 +53,7 @@ This wiki describes the some common actions and changes needed to set up and cus
 
 - Creating a REST API route
 
-## Deployments
+## Server & deployments
 
-- 
+- Setting up ...
+- Deploying ...

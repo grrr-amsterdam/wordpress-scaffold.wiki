@@ -6,7 +6,7 @@ If you only need to add data to a single template (and all templates rendered by
 
 #### Example #1
 
-We're using pagination for all archives, except the `example` post type:
+In `archives.php`, we're using pagination for all archives, except the `example` post type:
 
 ```php
 $context = Timber::get_context();
@@ -20,19 +20,17 @@ if (is_post_type_archive('example')) {
     $context['posts'] = new Timber\PostQuery();
 }
 
-Timber::render('base.twig', $context, TWIG_CACHE_TTL);
+Timber::render('base.twig', $context);
 ```
 
 #### Example #2
 
-Adding a `specials` variable with an array of special posts from the `example` post type.
+In `template-example.php`, we're adding a `specials` variable with an array of special posts from the `example` post type.
 
 ```php
 $context = Timber::get_context();
-
 $context['specials'] = (new PostTypes\Example)->fetch_special_examples();
-
-Timber::render('base.twig', $context, TWIG_CACHE_TTL);
+Timber::render('base.twig', $context);
 ```
 
 ### Adding data to all templates

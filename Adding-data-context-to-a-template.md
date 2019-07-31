@@ -1,9 +1,5 @@
 Each Twig template can access a global _context_, given that it's not included with the `only` attribute, [limiting the context](https://twig.symfony.com/doc/2.x/tags/include.html). Adding data to your template means you'll need to add it to the global context.
 
-### Adding data to all templates
-
-The global context can be seen in `Grrr\Theme\Setup`. You can add data there, which will make it available to all templates.
-
 ### Adding data to a single template
 
 After fetching the context in the PHP template, add the data before rendering the Twig template.
@@ -25,9 +21,9 @@ if (is_post_type_archive('example')) {
 Timber::render('base.twig', $context, TWIG_CACHE_TTL);
 ```
 
+### Adding data to all templates
 
-
- 
+The global context can be seen in `Grrr\Theme\Setup`. You can add data there, which will make it available to all templates. 
 
 ### Limiting data in a template/partial
 

@@ -8,7 +8,7 @@ To require a plugin, run:
 $ composer require wpackagist-plugin/<plugin-slug>
 ```
 
-### Finding plugins
+### Finding a plugin
 
 There are two methods to find plugins: 
 

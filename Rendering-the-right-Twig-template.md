@@ -1,4 +1,4 @@
-Since we're using Twig templates, we'll need to instruct WordPress to look for the right Twig templates. This means we're still using the template lookup systems used by WordPress (see [WordPress template hierarchy](WordPress-template-hierarchy)). In those PHP files, we guide WordPress to the templates we want.
+Since we're using Twig templates, we'll need to instruct WordPress to look for the right Twig templates. This means we'll use the lookup system specified by the [WordPress template hierarchy](WordPress-template-hierarchy) to fetch the right PHP file. In that PHP file we'll specify the right Twig template.
 
 Here's an example of `single.php`. This will first check if there's a specific template for the requested post type, and then fall back to `single.twig` if there isn't:
 

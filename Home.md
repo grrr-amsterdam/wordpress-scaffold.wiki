@@ -9,7 +9,6 @@ This wiki describes the most common actions and changes needed to set up and cus
 - [Prerequisites](Prerequisites)
 - [Setting up a project](Setting-up-a-project)
 - [Generating front-end assets](Generating-front-end-assets)
-- Available CLI commands
 
 ## WordPress & plugins
 - Adding a plugin
@@ -63,8 +62,10 @@ This wiki describes the most common actions and changes needed to set up and cus
 - Creating a REST API route
 - Creating an admin view
 - Adding a scheduled event
+- Adding a WP-CLI command
 
 ## Server & deployments
 
 - Setting up ...
+- Connecting to a server
 - Deploying ...

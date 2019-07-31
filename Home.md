@@ -8,7 +8,12 @@ This wiki describes the most common actions and changes needed to set up and cus
 
 - Prerequisites
 - Setting up a project
+- Generating front-end assets
 - Available CLI commands
+
+## WordPress & plugins
+- Adding a plugin
+- Updating WordPress & plugins
 
 ## Theme setup
 

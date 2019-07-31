@@ -27,7 +27,7 @@ This wiki describes the most common actions and changes needed to set up and cus
 
 ## Shortcodes & metaboxes
 
-- Adding a shortcode
+- [Adding a shortcode](Adding-a-shortcode)
 - ...
 
 ## Templates

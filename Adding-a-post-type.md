@@ -35,10 +35,10 @@ For all available arguments of the underlying `register_post_type ` used, view t
 
 A few common configuration options for post types are:
 
-- **No featured image**. Remove the `thumbnail` from the `supports` array and add it to your class.
-- **Adding a taxonomy**. Add the taxonomy slug to the `taxonomies` array and add it to your class.
-- **No single/detail page**. Set `public` to `false`. It will not have an archive page, but is queryable.
-- **No archive/index page**. Set `has_archive` to `false`. It will still have a single/detail page, and is queryable.
+- **No featured image**: remove the `thumbnail` from the `supports` array and add it to your class.
+- **Adding a taxonomy**: add the taxonomy slug to the `taxonomies` array and add it to your class.
+- **No single/detail page**: set `public` to `false`. It will not have an archive page, but is queryable.
+- **No archive/index page**: set `has_archive` to `false`. It will still have a single/detail page, and is queryable.
 
 ### Choosing an icon
 

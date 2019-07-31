@@ -33,12 +33,12 @@ This wiki describes the some common actions and changes needed to set up and cus
 
 ## Advanced Custom Fields (ACF)
 
-- Structure & naming convention (blocks, partials, clones)
+- Structure & naming conventions
 - Flexible content
-  - CMS
-  - Blocks
-  - Rendering
-- Options & snippets
+  - Adding a block
+  - Adding it to a template
+  - Adjusting the CMS preview
+- Theme options & snippets
 - Storing groups and fields & syncing 
 
 ## Admin/CMS
@@ -52,3 +52,7 @@ This wiki describes the some common actions and changes needed to set up and cus
 ## REST API
 
 - Creating a REST API route
+
+## Deployments
+
+- 

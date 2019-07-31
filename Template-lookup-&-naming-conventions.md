@@ -17,7 +17,7 @@ We're using a few naming conventions for certain types of templates (mostly base
 
 We're prefixing specific templates, meaning all templates for specific post type start with that types name (eg. `example-single`, `example-archive`, etc..). 
 
-Furthermore, we're putting all specific templates in folders. Having the name in the file itself makes it more clear what the template is while working on it.
+Furthermore, we're putting all specific templates in folders. Having the name in the file itself makes it more clear what the template is while working on it, and having folders keeps everything clean and tidy.
 
 ```sh
 templates/archives/<name>-archive.twig
@@ -33,13 +33,13 @@ templates/templates/<name>-template.twig
 
 Since we're using Twig templates, we'll need to instruct WordPress to look for the right Twig templates. This means we're still using the template lookup systems used by WordPress. In those PHP files, we guide WordPress to the templates we want.
 
-Here's an example of `page.php`. This will first check if there's a specific template for the requested post type, and then fall back to `page.twig` if there isn't:
+Here's an example of `single.php`. This will first check if there's a specific template for the requested post type, and then fall back to `single.twig` if there isn't:
 
 ```php
 $context = Timber::get_context();
 $context['templates'] = [
-    'page-' . $post->post_name . '.twig',
-    'page.twig',
+    'single-' . $post->post_name . '.twig',
+    'single.twig',
 ];;
 Timber::render('base.twig', $context);
 ```

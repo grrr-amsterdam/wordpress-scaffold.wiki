@@ -11,7 +11,7 @@ This wiki describes the most common actions and changes needed to set up and cus
 - [Generating front-end assets](Generating-front-end-assets)
 
 ## WordPress & plugins
-- Adding a plugin
+- [Adding a regular plugin](Adding-a-regular-plugin)
 - Adding a paid plugin
 - Updating WordPress & plugins
 

@@ -13,7 +13,7 @@ This wiki describes the most common actions and changes needed to set up and cus
 ## WordPress & plugins
 - [Adding a regular plugin](Adding-a-regular-plugin)
 - [Adding a paid plugin](Adding-a-paid-plugin)
-- Updating WordPress & plugins
+- [Updating WordPress & plugins](Updating-WordPress-&-plugins)
 
 ## Theme setup
 

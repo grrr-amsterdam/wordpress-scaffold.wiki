@@ -9,7 +9,8 @@ Custom Twig functions can be found in `Grrr\Twig\Functions`. New functions shoul
 
 {#
 <svg aria-hidden="true" role="presentation" focusable="false" data-icon="cross"> 
-    <use xlink:href="http://localhost.example.com/app/themes/<theme>/assets/build/images/icons.svg#cross"/> 
+    <use xlink:href="http://localhost.example.com/app/themes/
+        theme/assets/build/images/icons.svg#cross"/> 
 </svg>
 #}
 ```

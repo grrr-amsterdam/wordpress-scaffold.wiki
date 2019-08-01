@@ -1,11 +1,11 @@
-By default, ACF stores all fields in the database. This doesn't work when you have multiple developers and environments. Therefore we're using the [local JSON](https://www.advancedcustomfields.com/resources/local-json/) feature, which means all added or updated field groups are save inside a `acf-json` folder inside the theme.
+By default, ACF stores all fields in the database. This doesn't work when you have multiple developers and environments. Therefore we're using the [local JSON](https://www.advancedcustomfields.com/resources/local-json/) feature, which means all added or updated field groups are saved inside a `acf-json` folder inside the theme.
+
+All updates to field groups are stored in the repository. This means they get _spawned_ or _applied_ as soon as the change is available in the application. There is however a distinction to be made between the _spawned_ functionality in the templates/CMS, and when editing the field groups.
 
 ### Synchronization actions
 
-Updates to field groups are stored in the repository. This means they get _spawned_ or _applied_ as soon as the change is available in the application. 
-
-- When deploying, no synchronization is needed on the server
-- When syncing locally, you'll need to sync!
+- When deploying to a server, no manual synchronization is needed
+- In development, you'll need to sync changes made by others before making changes yourself
 
 ### Caveats
 

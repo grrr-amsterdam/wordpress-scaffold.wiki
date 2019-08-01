@@ -1,5 +1,3 @@
-# Wordpress scaffold wiki
-
 This wiki describes the most common actions and changes needed to set up and customize a WordPress project based on this scaffold. It also includes some usages examples and conventions.
 
 If the docs mention '__Go to__':

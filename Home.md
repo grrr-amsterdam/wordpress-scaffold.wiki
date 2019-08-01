@@ -7,8 +7,6 @@ If the docs mention going to..:
 - `Grrr\Something` it's referring to the PHP namespace
 - `Lorem › Ipsum` it's a menu flow in the CMS
 
-**Note**: this wiki is work in progress.
-
 ## Getting started
 
 - [Prerequisites](Prerequisites)

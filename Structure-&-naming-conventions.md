@@ -1,5 +1,3 @@
-
-
 ### Naming field groups
 
 We follow a strict naming convention, depending on where the field group is linked to:

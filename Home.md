@@ -62,7 +62,7 @@ If the docs mention going to..:
 - Flexible content
   - Adding a block
   - Adding it to a template
-  - [Adjusting the CMS previews](Adjusting the CMS previews)
+  - [Adjusting the CMS previews](Adjusting-the-CMS-previews)
 - [Pre-filling select options](Pre-filling-select-options)
 - [Adding theme options & snippets](Adding-theme-options-&-snippets)
 

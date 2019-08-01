@@ -1,6 +1,4 @@
-Sometimes you want to have (programmatic) control over which options a user can choose in an ACF dropdown. 
-
-### Pre-filling select options
+Sometimes you want to have programmatic control over which options a user can choose in an ACF dropdown. To do so:
 
 - Go to `Grrr\Acf\SelectPrefiller`
 - Add a hook for a specific field name

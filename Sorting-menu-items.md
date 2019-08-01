@@ -4,4 +4,4 @@ To allow for easy rearrangement of the menu items, we've added the `Admin Menu E
 
 - If not enabled, enable it in `Plugins`
 - Go to `Settings › Menu Editor`
-- Arrange accordingly (note that _whitespace separators_ are also available)
+- Arrange to your liking (note that _whitespace separators_ are also available)

@@ -54,7 +54,7 @@ If the docs mention going to..:
 ## Advanced Custom Fields (ACF)
 
 * [Naming conventions & modularity](Naming-conventions-&-modularity)
-* [Saving and syncing field groups](Saving-and-syncing-field-groups)
+* [Saving & syncing field groups](Saving-&-syncing-field-groups)
 
 - Common patterns
   - Page titles

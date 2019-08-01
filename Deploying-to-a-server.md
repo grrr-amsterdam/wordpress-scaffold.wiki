@@ -9,3 +9,9 @@ $ sh deploy.sh <environment> <branch/tag>
 ```
 
 Tip: create a `deploy` alias for `sh deploy.sh`.
+
+---
+
+See also:
+
+- [Settings up deployments](Settings-up-deployments) if any issue arrises

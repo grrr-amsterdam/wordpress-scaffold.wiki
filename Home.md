@@ -60,7 +60,7 @@ If the docs mention going to..:
   - Page titles
   - Conditional fields
 - Adding a flexible content block
-- Rendering flexible content
+- [Adding flexible content to a template](Adding-flexible-content-to-a-template)
 - [Adjusting flexible content CMS previews](Adjusting-the-CMS-previews)
 - [Pre-filling select options](Pre-filling-select-options)
 - [Adding theme options & snippets](Adding-theme-options-&-snippets)

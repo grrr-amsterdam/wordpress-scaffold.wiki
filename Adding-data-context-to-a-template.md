@@ -6,7 +6,7 @@ If you only need to add data to a single template (and all templates rendered by
 
 #### Example #1
 
-In `archives.php`, we're using pagination for all archives, except the `example` post type:
+In `archives.php`, we're using pagination for all archives, except the `example` post type. We'll show all posts without any limit:
 
 ```php
 $context = Timber::get_context();

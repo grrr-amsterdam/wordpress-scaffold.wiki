@@ -56,9 +56,6 @@ If the docs mention going to..:
 * [Naming conventions & modularity](Naming-conventions-&-modularity)
 * [Saving & syncing field groups](Saving-&-syncing-field-groups)
 
-- Common patterns
-  - Page titles
-  - Conditional fields
 - [Adding a flexible content block](Adding-a-flexible-content-block)
 - [Adding flexible content to a template](Adding-flexible-content-to-a-template)
 - [Adjusting flexible content CMS previews](Adjusting-the-CMS-previews)

@@ -3,7 +3,7 @@ Sometimes you want to have (programmatic) control over which options a user can 
 - The values or labels for the options are generated programmatically
 - The values and labels for the options are reused across multiple groups
 
-Scenarios where this applies are:
+Example scenarios where this applies are:
 
 - Allowing the user to select a few global colours used in the front-end
 - Allowing the user to select an asset, like video or icon

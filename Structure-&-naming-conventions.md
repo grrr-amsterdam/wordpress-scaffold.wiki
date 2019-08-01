@@ -14,3 +14,9 @@ We follow a strict naming convention, depending on where the field group is link
 ### Modularity
 
 We try to keep our field groups [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself). This means that if there's shared functionality between groups, it's probably better to create a _partial_ for it. This way you can clone it into the groups using the fields, and you only need to update it once.
+
+---
+
+See also:
+
+- [Clone](https://www.advancedcustomfields.com/resources/clone/) in the ACF documentation

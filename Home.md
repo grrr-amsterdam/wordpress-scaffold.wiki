@@ -58,7 +58,7 @@ This wiki describes the most common actions and changes needed to set up and cus
   - Adjusting the CMS preview
 - [Pre-filling select options](Pre-filling-select-options)
 - [Theme options & snippets](Theme-options-&-snippets)
-- Storing groups and fields & syncing 
+- [Saving and syncing field groups](Saving-and-syncing-field-groups)
 
 ## Advanced
 

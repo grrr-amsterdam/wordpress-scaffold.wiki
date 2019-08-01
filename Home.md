@@ -50,6 +50,7 @@ If the docs mention '__Go to__':
 ## Advanced Custom Fields (ACF)
 
 * [Naming conventions & modularity](Naming-conventions-&-modularity)
+* [Field group layout conventions](Field-group-layout-conventions)
 * [Saving & syncing field groups](Saving-&-syncing-field-groups)
 
 - [Adding a flexible content block](Adding-a-flexible-content-block)

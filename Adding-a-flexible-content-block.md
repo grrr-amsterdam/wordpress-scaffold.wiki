@@ -22,7 +22,7 @@ Add one field:
 
 ### 3. Create a block template
 
-Following the [file & folder structure](File-&-folder-structure), we'll create a new template for the block itself:
+We'll create a new template for the block, following the [file & folder structure](File-&-folder-structure):
 
 `templates/blocks/image-gallery-block.twig`
 
@@ -30,16 +30,24 @@ This is the block that will be rendered by the server.
 
 ### 4. Create a flex template
 
-Following the [file & folder structure](File-&-folder-structure), we'll create a template for the flex wrapper, which will render the block:
+We'll create a flex wrapper template:
 
 `templates/flexibles/image-gallery-flex.twig`
 
-This blocks only function is to render the actual block:
+... which will render the _real block_:
 
+```twig
 {% include 'blocks/image-gallery-block.twig' with {
     title: flex.title,
     images: flex.images,
 } only %}
+```
 
+This forces you to make the _real block_ accept arguments that aren't necessarily coming from _flexible content_. This allows you to reuse the block in contexts which aren't 'flexible content'. The flex wrapper only acts as a wrapper shell to render the _real block_, and this also allows you to render multiple blocks based on decisions made in the flexible content settings for that block.
 
-This forces you to make the _real block_ accept arguments that aren't necessarily coming from _flexible content_. This allows you to reuse the block in contexts which aren't 'flexible content'. The flex wrapper only acts as a wrapper shell to render the _real block_.
+--- 
+
+See also:
+
+- [ACF Naming conventions & modularity](Naming-conventions-&-modularity)
+- [Template file & folder structure](File-&-folder-structure)

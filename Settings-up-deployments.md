@@ -9,6 +9,11 @@ In `config/deploy.rb`:
 - Set the `application` name (in kebab-casing)
 - Set the `repo_url`
 
+In `config/deploy/<environment>.rb`:
+
+- Set the `server` hostname or IP address
+- Set the SSH `user`
+- Set the `deploy_to` directory
 
 
 ### First time server setup

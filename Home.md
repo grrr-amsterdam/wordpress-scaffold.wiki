@@ -59,10 +59,9 @@ If the docs mention going to..:
 - Common patterns
   - Page titles
   - Conditional fields
-- Flexible content
-  - Adding a block
-  - Adding it to a template
-  - [Adjusting the CMS previews](Adjusting-the-CMS-previews)
+- Adding a flexible content block
+- Rendering flexible content
+- [Adjusting flexible content CMS previews](Adjusting-the-CMS-previews)
 - [Pre-filling select options](Pre-filling-select-options)
 - [Adding theme options & snippets](Adding-theme-options-&-snippets)
 

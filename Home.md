@@ -24,7 +24,7 @@ This wiki describes the most common actions and changes needed to set up and cus
 
 - [Customizing the login screen](Customizing-the-login-screen)
 - [Sorting menu items](Sorting-menu-items)
-- Adjusting the TinyMCE editor options
+- [Adjusting the TinyMCE editor options](Adjusting-the-TinyMCE-editor-options)
 - Adjusting the TinyMCE editor styling
 
 ## Post types, taxonomies & shortcodes

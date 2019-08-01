@@ -73,4 +73,4 @@ If the docs mention going to..:
 
 - Settings up deployments
 - [Connecting to a server via SSH](Connecting-to-a-server-via-SSH)
-- Deploying to a server
+- [Deploying to a server](Deploying to a server)

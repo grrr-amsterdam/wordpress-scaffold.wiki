@@ -11,7 +11,6 @@ If the docs mention '__Go to__':
 
 - [Prerequisites](Prerequisites)
 - [Setting up a project](Setting-up-a-project)
-- [Generating front-end assets](Generating-front-end-assets)
 
 ## WordPress & plugins
 - [Adding a regular plugin](Adding-a-regular-plugin)
@@ -22,6 +21,7 @@ If the docs mention '__Go to__':
 
 - [Adding navigation menus](Adding-navigation-menus)
 - [Adding image sizes](Adding-image-sizes)
+- [Generating front-end assets](Generating-front-end-assets)
 
 ## Admin & Editor
 

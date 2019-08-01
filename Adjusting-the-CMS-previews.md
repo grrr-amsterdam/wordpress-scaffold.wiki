@@ -7,4 +7,4 @@ We've created a preview of all flexible content blocks in the CMS. It show the b
 
 ---
 
-<img width="796" alt="Screenshot 2019-08-01 at 12 11 39" src="https://user-images.githubusercontent.com/1607628/62285826-b6e29300-b456-11e9-912d-4cf17dadf64a.png">
+[<img width="796" alt="Screenshot 2019-08-01 at 12 11 39" src="https://user-images.githubusercontent.com/1607628/62285826-b6e29300-b456-11e9-912d-4cf17dadf64a.png">](https://user-images.githubusercontent.com/1607628/62285826-b6e29300-b456-11e9-912d-4cf17dadf64a.png)

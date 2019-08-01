@@ -59,7 +59,7 @@ If the docs mention going to..:
 - Common patterns
   - Page titles
   - Conditional fields
-- Adding a flexible content block
+- [Adding a flexible content block](Adding-a-flexible-content-block)
 - [Adding flexible content to a template](Adding-flexible-content-to-a-template)
 - [Adjusting flexible content CMS previews](Adjusting-the-CMS-previews)
 - [Pre-filling select options](Pre-filling-select-options)

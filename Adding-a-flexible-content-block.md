@@ -1,8 +1,8 @@
-There are a few steps involved when adding a [flexible content](https://www.advancedcustomfields.com/resources/flexible-content/) block. In this case we'll create a block for an 'image gallery'.
+There are a few steps involved when adding a [flexible content](https://www.advancedcustomfields.com/resources/flexible-content/) block. 
 
 ### 1. Create the block in ACF
 
-Create the block you want, following the [naming conventions](Naming-conventions-&-modularity). We'll call it:
+We'll create a block for an _image gallery_, following the [naming conventions](Naming-conventions-&-modularity):
 
 `Block › Image Gallery`
 
@@ -19,4 +19,18 @@ Add one field:
 - `Name`: `clone`
 - `Type`: `Clone`
 - `Fields`: search for the field and select `All fields from Block › Image Gallery field group`
+
+### 3. Create a block template
+
+Following the [file & folder structure](File-&-folder-structure), we'll create a new template for the block itself:
+
+`templates/blocks/image-gallery-block.twig`
+
+This is the block that will be rendered by the server.
+
+### 4. Create a flex template
+
+Following the [file & folder structure](File-&-folder-structure), we'll create a template for the flex wrapper, which will render the block:
+
+`templates/flexibles/image-gallery-flex.twig`
 

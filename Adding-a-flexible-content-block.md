@@ -34,3 +34,12 @@ Following the [file & folder structure](File-&-folder-structure), we'll create a
 
 `templates/flexibles/image-gallery-flex.twig`
 
+This blocks only function is to render the actual block:
+
+{% include 'blocks/image-gallery-block.twig' with {
+    title: flex.title,
+    images: flex.images,
+} only %}
+
+
+This forces you to make the _real block_ accept arguments that aren't necessarily coming from _flexible content_. This allows you to reuse the block in contexts which aren't 'flexible content'. The flex wrapper only acts as a wrapper shell to render the _real block_.

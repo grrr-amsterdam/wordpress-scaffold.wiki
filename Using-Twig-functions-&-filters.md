@@ -1,37 +1,29 @@
-Since we're using Twig to render our templates, we can't simply add PHP to our templates to modify data or content. We'll need to resort to Twig filters and functions.
+Since we're using Twig to render our templates, we can't simply add PHP to our templates to modify data or content. We'll need to resort to Twig [filters](https://twig.symfony.com/doc/2.x/filters/index.html) and [functions](https://twig.symfony.com/doc/2.x/functions/index.html).
 
 ### Using and adding custom functions
 
-Custom Twig functions can be found in `Grrr\Twig\Functions`. New functions should usually be added there, unless they're really specific for a class (eg. a post type).
-
-Example: a function function to get an icon from a generated SVG icon sprit:
+Custom Twig functions can be found in `Grrr\Twig\Functions`. New functions should usually be added there, unless they're really specific for a class (eg. a post type). An example:
 
 ```twig
 {{ svg('cross')|raw }}
-```
 
-.... which will output:
-
-```
+{#
 <svg aria-hidden="true" role="presentation" focusable="false" data-icon="cross"> 
     <use xlink:href="http://localhost.example.com/app/themes/<theme>/assets/build/images/icons.svg#cross"/> 
 </svg>
+#}
 ```
 
 ### Using and adding custom filters
 
-Custom Twig functions can be found in `Grrr\Twig\Filters`. New filters should be added there.
-
-Example: a simple slugify filer:
+Custom Twig filters can be found in `Grrr\Twig\Filters`. New filters should be added there. An example:
 
 ```twig
 {{ title|slugify }}
-```
 
-.... which will output:
-
-```
+{#
 i-am-the-title
+#}
 ```
 
 ### Default functions/filters

@@ -23,8 +23,11 @@ This will create a few directories, install Composer and WP-CLI, and copy some f
 
 ### Resolving issues
 
+Capistrano is not always clear on what the issue is and where it comes from. Some common pitfalls:
+
 - Make sure your [SSH key is forwarded](https://developer.github.com/v3/guides/using-ssh-agent-forwarding/)
 - Make sure your SSH key is added to your shell. Add this to your `.bash_profile` (or alternative) will ensure it is loaded every time: `ssh-add ~/.ssh/id_rsa > /dev/null 2>&1`
+- Make sure the branch or tag you're trying to deploy exist
 
 ---
 

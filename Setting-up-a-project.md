@@ -4,11 +4,9 @@ To start a new project, run:
 $ composer create-project grrr-amsterdam/wordpress-scaffold <project-name>
 ```
 
-This will create a new project in the chosen directory. After the project is created by Composer, an interactive shell will be initiated. This interactive setup will prompt you with some questions.
+This will create a new project in the chosen directory. After the project is created by Composer, an interactive shell will be initiated. This interactive setup will prompt you with some questions, and will concurrently run the some tasks:
 
 ## Tasks
-
-During this interactive setup, the following tasks will run:
 
 - Install Composer dependencies (root and theme)
 - Create and prefill a `.env` file (essentials only)

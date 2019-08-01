@@ -2,10 +2,10 @@
 
 This wiki describes the most common actions and changes needed to set up and customize a WordPress project based on this scaffold. It also includes some usages examples and conventions.
 
-If the docs mention going to..:
+If the docs mention '__Go to__':
 
-- `Grrr\Something` it's referring to the PHP namespace
-- `Lorem › Ipsum` it's a menu flow in the CMS
+- `Grrr\Something`: it's referring to the PHP namespace
+- `Lorem › Ipsum`: it's a menu flow in the CMS
 
 ## Getting started
 

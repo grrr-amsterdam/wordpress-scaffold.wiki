@@ -25,7 +25,7 @@ There are a few custom helper functions usable in the Twig templates. Underscore
 Get any option from a group:
 
 ```twig
-option('title', 'cookie bar') }}
+{{ option('title', 'cookie bar') }}
 ```
 
 Get any snippet:

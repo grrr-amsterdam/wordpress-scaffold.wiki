@@ -72,5 +72,5 @@ If the docs mention going to..:
 ## Server & deployments
 
 - Setting up ...
-- Connecting to a server
+- [Connecting to a server via SSH](Connecting-to-a-server-via-SSH)
 - Deploying ...

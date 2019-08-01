@@ -1,6 +1,6 @@
 Sometimes you need to add an option or a small snippet which can't be placed in specific place. That's were [ACF options pages](https://www.advancedcustomfields.com/add-ons/options-page/) come into play. We have a default options page called `Theme Options`. 
 
-It's possible to add more top level pages, but usually adding subpages to the existing page will suffice.
+It's possible to add more top level pages, but usually adding subpages to the existing one will suffice.
 
 ### Add an options page
 

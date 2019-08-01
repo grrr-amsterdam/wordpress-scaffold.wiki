@@ -1,11 +1,15 @@
 We're using a some naming conventions for certain types of templates. Some are based on WordPress conventions, some are invented by ourselves.
 
+### Template types
+
 - `Archive`: an index page for a post type
 - `Block`: a page block, mostly used by ACF flexible content
 - `Flex`: a wrapper for blocks, used by ACF flexible content
 - `Preview`: used to display a preview version of the post type
 - `Single`: a detail page for a post type
 - `Template`: a page template (chosen in the `Page Attributes` metabox)
+
+### Template folder & filenames
 
 We're prefixing specific templates, meaning all templates for specific post type start with that types name (eg. `example-single`, `example-archive`, etc..). 
 

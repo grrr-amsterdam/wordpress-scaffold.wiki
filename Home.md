@@ -71,6 +71,6 @@ If the docs mention going to..:
 
 ## Server & deployments
 
-- Setting up ...
+- Settings up deployments
 - [Connecting to a server via SSH](Connecting-to-a-server-via-SSH)
-- Deploying ...
+- Deploying to a server

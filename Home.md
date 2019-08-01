@@ -57,7 +57,7 @@ This wiki describes the most common actions and changes needed to set up and cus
   - Adding it to a template
   - Adjusting the CMS preview
 - [Pre-filling select options](Pre-filling-select-options)
-- Theme options & snippets
+- [Theme options & snippets](Theme-options-&-snippets)
 - Storing groups and fields & syncing 
 
 ## Advanced

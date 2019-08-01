@@ -8,4 +8,4 @@ front-page.php -› template-<name>.php -› page-<slug>.php -› page-<id>.php 
 
 See the [visual overview](https://wphierarchy.com/) to get a better impression.
 
-![WordPress template hierarchy](https://developer.wordpress.org/files/2014/10/Screenshot-2019-01-23-00.20.04.png)
+[![WordPress template hierarchy](https://developer.wordpress.org/files/2014/10/Screenshot-2019-01-23-00.20.04.png)](https://developer.wordpress.org/files/2014/10/Screenshot-2019-01-23-00.20.04.png)

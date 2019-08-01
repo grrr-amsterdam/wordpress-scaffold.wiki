@@ -1,4 +1,4 @@
-Sometimes you need a specific template for regular pages. In that you can use _custom page templates_, which can be chosen in the 'Page Attributes' metabox on any page and post types that support it.
+Sometimes you need a specific template for regular pages. In that you can use _custom page templates_, which can be chosen in the _Page Attributes_ metabox on any page and post types that support it.
 
 Here's how you create it:
 

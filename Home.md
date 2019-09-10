@@ -72,3 +72,4 @@ If the docs mention '__Go to__':
 - [Settings up deployments](Settings-up-deployments)
 - [Deploying to a server](Deploying-to-a-server)
 - [Connecting to a server via SSH](Connecting-to-a-server-via-SSH)
+- [Using WP-CLI on the server](Using-WP-CLI-on-the-server)

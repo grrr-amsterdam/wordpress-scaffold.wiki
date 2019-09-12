@@ -8,7 +8,7 @@ This will create a new project in the chosen directory. After the project is cre
 
 ## Tasks
 
-- Install Composer dependencies (root and theme)
+- Install Composer dependencies
 - Create and prefill a `.env` file (essentials only)
 - Create a database (if a database server is available and credentials are correct)
 - Install WordPress

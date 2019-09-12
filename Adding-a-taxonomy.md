@@ -19,7 +19,7 @@ class ExampleType extends TaxonomyAbstract {
 
     protected $_args = [
         'rewrite' => [
-            'slug' => '<post_type_slug>/type',
+            'slug' => '<post-type-slug>/type',
         ],
     ];
 
@@ -40,4 +40,3 @@ We're using the second method, since that show in the post type itself which tax
 ### Naming caveats
 
 - The registered name cannot be longer than 32 characters
-- It cannot contain hyphens like in post types, so we'll use underscores (`example_type`)

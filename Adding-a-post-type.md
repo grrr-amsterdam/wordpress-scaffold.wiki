@@ -48,4 +48,3 @@ You can choose an icon from the WordPress [Dashicons](https://developer.wordpres
 ### Naming caveats
 
 - The registered name cannot be longer than 20 characters
-- It cannot contain underscores like in taxonomies, so we'll use hyphens (`simple-example`)

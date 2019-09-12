@@ -22,7 +22,7 @@ class Example extends PostTypeAbstract {
         'public' => true,
         'has_archive' => true,
         'taxonomies' => [
-            'example_type',
+            'example-type',
         ],
     ];
 

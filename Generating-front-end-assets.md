@@ -2,7 +2,7 @@ The [@grrr/gulpfile](https://github.com/grrr-amsterdam/gulpfile) package is used
 
 ### Building assets
 
-Commands are normally run from inside the theme folder (`web/app/themes/<theme-name>/`). However, there are two symlinks in the root of the project which should enable you to run these commands from the root as well:
+Commands are normally run from inside the theme folder (`web/app/themes/<theme-name>/`). However, there are symlinks in the root of the project which should enable you to run these commands from the root as well:
 
 ```sh
 # Build once

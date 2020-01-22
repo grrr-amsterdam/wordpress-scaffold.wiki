@@ -6,7 +6,7 @@ The scaffold has the following requirements:
 
 To run WordPress itself, you'll either need to..:
 
-- Spin up the provided Docker container (_to be added shortly_)
+- Spin up the provided [Docker container](Docker)
 - Have a web server like Apache or nginx with PHP and a MySQL/MariaDB server. A good starting point is [this guide](https://getgrav.org/blog/macos-mojave-apache-multiple-php-versions).
 
 ## Installation instructions

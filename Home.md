@@ -8,6 +8,7 @@ If the docs mention '__Go to__':
 ## Getting started
 
 - [Prerequisites](Prerequisites)
+- [Running in Docker](Docker)
 - [Setting up a project](Setting-up-a-project)
 
 ## WordPress & plugins

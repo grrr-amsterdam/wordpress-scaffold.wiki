@@ -8,6 +8,8 @@ docker-compose exec php sh
 
 You get a prompt with `php` and the source code available.
 
+[The GRRR guidelines](https://guidelines.grrr.tech/docker/) contain additional information about our Docker setup.
+
 ## Performance on MacOS
 
 On MacOS Docker is quite slow. That's due to I/O performance issues. To bypass those problems NFS could be used. Copy `docker-compose.development.yml` to `docker-compose.override.yml` and restart the containers. The volume use the NFS drivers to retrieve data. To configure NFS [read this tutorial on Medium](https://medium.com/@sean.handley/how-to-set-up-docker-for-mac-with-native-nfs-145151458adc).

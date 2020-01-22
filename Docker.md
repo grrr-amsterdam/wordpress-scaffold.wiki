@@ -1,3 +1,7 @@
+## Performance on MacOS
+
+On MacOS Docker is quite slow. That's due to I/O performance issues. To bypass those problems NFS could be used. Copy `docker-compose.development.yml` to `docker-compose.override.yml` and restart the containers. create a NFS volume to access the application code. To configure NFS [read this tutorial on Medium](https://medium.com/@sean.handley/how-to-set-up-docker-for-mac-with-native-nfs-145151458adc).
+
 A common reason 
 ```bash
 # Create your personal configuration by coping the opinionated default configuration

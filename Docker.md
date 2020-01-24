@@ -2,7 +2,7 @@
 
 ## Run with Docker
 
-Beside using a local webserver you can use Docker Compose to start a webserver with a database to run your WordPress Scaffold project.
+Besides using a local webserver you can use Docker Compose to start a webserver with a database to run your WordPress Scaffold project.
 
 Build, create and start the containers:
 
@@ -46,7 +46,7 @@ services:
 Connect to the WordPress database from your host:
 
 ```shell script
-$ mysql -h 127.0.0.1 -P 1234 -u root -p your-database-name
+$ docker-compose exec db mysql -uroot -u root -p your-database-name
 # The password can be found in `docker-compose.yml`
 ```
 

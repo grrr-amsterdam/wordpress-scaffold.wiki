@@ -7,7 +7,7 @@ Beside using a local webserver you can use Docker Compose to start a webserver w
 Build, create and start the containers:
 
 ```shell script
-docker-compose up
+$ docker-compose up
 ```
 
 Now visit [http://wordpress-scaffold.localhost](http://wordpress-scaffold.localhost) to see the result.
@@ -16,8 +16,8 @@ Look for common errors and other possibilities with Docker [on the wiki](wiki/Do
 
 [`README.md`](https://github.com/grrr-amsterdam/wordpress-scaffold/blob/master/README.md) contains the basic steps to start using Docker. To run CLI commands as mentioned in the documentation you have to open a shell session on the php container.
 
-```
-docker-compose exec php sh
+```shell script
+$ docker-compose exec php sh
 ```
 
 You get a prompt with `php` and the source code available.
@@ -45,8 +45,8 @@ services:
 
 Connect to the WordPress database from your host:
 
-```bash
-mysql -h 127.0.0.1 -P 1234 -u root -p your-database-name
+```shell script
+$ mysql -h 127.0.0.1 -P 1234 -u root -p your-database-name
 # The password can be found in `docker-compose.yml`
 ```
 

@@ -1,5 +1,19 @@
 > The Docker setup is not suitable for production, just for local development.
 
+## Run with Docker
+
+Beside using a local webserver you can use Docker Compose to start a webserver with a database to run your WordPress Scaffold project.
+
+Build, create and start the containers:
+
+```shell script
+docker-compose up
+```
+
+Now visit [http://wordpress-scaffold.localhost](http://wordpress-scaffold.localhost) to see the result.
+
+Look for common errors and other possibilities with Docker [on the wiki](wiki/Docker).
+
 [`README.md`](https://github.com/grrr-amsterdam/wordpress-scaffold/blob/master/README.md) contains the basic steps to start using Docker. To run CLI commands as mentioned in the documentation you have to open a shell session on the php container.
 
 ```

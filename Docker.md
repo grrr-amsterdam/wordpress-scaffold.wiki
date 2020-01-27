@@ -12,7 +12,7 @@ $ docker-compose up
 
 Now visit [http://wordpress-scaffold.localhost](http://wordpress-scaffold.localhost) to see the result.
 
-Look for common errors and other possibilities with Docker [on the wiki](wiki/Docker).
+Look for common errors and other possibilities with Docker [on the wiki](https://github.com/grrr-amsterdam/wordpress-scaffold/wiki/Docker).
 
 [`README.md`](https://github.com/grrr-amsterdam/wordpress-scaffold/blob/master/README.md) contains the basic steps to start using Docker. To run CLI commands as mentioned in the documentation you have to open a shell session on the php container.
 
